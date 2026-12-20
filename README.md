@@ -1,5 +1,7 @@
 # git-livereload
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/windsorcli/git-livereload/badge)](https://scorecard.dev/viewer/?uri=github.com/windsorcli/git-livereload)
+
 A simple local server that livereloads local source files via a containerized git server with advanced rsync filtering support.
 
 ## Overview
